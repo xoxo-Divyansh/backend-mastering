@@ -1,0 +1,17 @@
+{
+  "name": "backend_project1",
+  "version": "1.0.0",
+  "description": "\"practice backend production_grade modeling & structure\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "javascript",
+    "backend",
+    "node.js",
+    "mongoose"
+  ],
+  "author": "Divyansh Raj Tripathi",
+  "license": "ISC"
+}
