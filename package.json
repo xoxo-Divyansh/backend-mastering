@@ -2,9 +2,10 @@
   "name": "backend_project1",
   "version": "1.0.0",
   "description": "\"practice backend production_grade modeling & structure\"",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon src/index.js"
   },
   "keywords": [
     "javascript",
@@ -13,5 +14,8 @@
     "mongoose"
   ],
   "author": "Divyansh Raj Tripathi",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
 }
