@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NotesApp</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <div class="main w-full min-h-screen bg-zinc-900">
+
+    <div class="form p-20 text-white">
+        <form action="/create" method="post">
+
+          <input type="text" class="block px-5 py-2 bg-zinc-600 outline-2 outline-gray-500 focus:outline-pink-400 w-1/4 rounded-md"
+            placeholder="Tital" name="title">
+
+          <textarea
+            class="block py-2 px-5 mt-2 bg-zinc-600 resize-none w-1/4 outline-2 outline-gray-500 focus:outline-blue-500 rounded-md"
+            placeholder="write your notes" name="details"></textarea>
+
+          <input type="submit" class="mt-2 px-4 py-1.5 rounded-md bg-blue-700" value="Create tasks">
+        </form>
+     
+    </div>
+    
+    <div class="px-10"><h1 class="text-3xl font-semibold text-zinc-600">Tasks</h1></div>
+    <div class="tasks flex flex-wrap p-10 gap-3">
+      <%if (files.length> 0) { %>
+        <% files.forEach(function(val){ %>
+
+          <!-- Tasks -->
+          <div class="task w-70 wrap-break-word bg-zinc-700 text-white text-center rounded-md p-2">
+            <h1 class="text-white font-semibold"><%= val %></h1>
+            
+
+            <div
+             class="flex w-full justify-between items-center mt-2">
+              <a href="/files/<%= val %>" class="text-blue-500">read more.</a>
+              <a href="/edit/<%= val %>" class="text-zinc-900 text-sm">Edit Name</a>
+            </div>
+
+          </div>
+          <% }) %>
+            <% } else { %>
+              <h3 class="text-zinc-400 font-medium">
+                no task yet!
+              </h3><a href="/"
+                class="text-blue-500 inline-block font-thin">read more.</a>
+              <% } %>
+
+    </div>
+    <!-- <div class="mt-10 px-15"><a href="/" class="text-blue-700 text-md">Back to Home..</a></div> -->
+  </div>
+  <script src="/javascripts/script.js"></script>
+</body>
+</html>

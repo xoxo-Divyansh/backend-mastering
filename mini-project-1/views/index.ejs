@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="w-full min-h-screen bg-zinc-900 text-white p-10">
+        <h3 class="text-3xl mb-5">Create User</h3>
+        <form action="/register" method="post" class=" flex flex-col items-center justify-center">
+            <input type="text" name="name" placeholder="Name" class="py-2 px-8 rounded-md bg-zinc-600 text-white mb-3 text-center  ">
+            <input type="text" name="username" placeholder="UserName" class="py-2 px-8 rounded-md bg-zinc-600 text-white mb-3 text-center  ">
+            <input type="number" name="age" placeholder="User's Age" class="py-2 px-8 rounded-md bg-zinc-600 text-white mb-3 text-center  ">
+            <input type="email" name="email" placeholder="Email" class="py-2 px-8 rounded-md bg-zinc-600 text-white mb-3 text-center  ">
+            <input type="password" name="password" placeholder="Password" class="py-2 px-8 rounded-md bg-zinc-600 text-white mb-3 text-center  ">
+            <input type="submit" value="Create User" class="py-2  px-5 rounded-md bg-blue-600 text-white text-sm">
+        </form> 
+
+
+    </div>
+</body>
+</html>

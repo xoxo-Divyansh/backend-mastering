@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>editNote</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+  <div class="main w-full p-10 min-h-screen bg-zinc-900 text-white">
+    <a href="/" class="text-blue-500 block mb-20 text-lg underline">Go Back to home!.</a>
+    <form action="/edit" method="post">
+
+        <input
+           class="block px-5 py-2 bg-zinc-800 w-1/4 rounded-md text-zinc-300 font-bold text-center"
+           type="text"
+           placeholder="Previous Name" 
+           name="previous"
+           disabled="true"
+           value=" <%= fileName %>">
+
+        <input
+           class="block px-5 py-2 bg-zinc-300 w-1/4 rounded-md mt-2 text-black"
+           type="text"
+           placeholder="New Name"
+            name="new">
+
+
+        <input
+        type="submit"
+         class="mt-2b px-4 py-1.5 mt-4 rounded-md bg-blue-700"  
+         value="Update Name">
+        
+        
+      </form>
+  </div>
+  
+  <script src="/javascripts/script.js"></script>
+</body>
+</html>
